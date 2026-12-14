@@ -1,5 +1,5 @@
 {
-    "version": "12.40.4",
+    "version": "12.41.0",
     "description": "Complete API development environment.",
     "homepage": "https://www.getpostman.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.pstmn.io/download/version/12.40.4/windows64#/dl.7z",
-            "hash": "sha1:fd7871bcf0e94dea80a158a312e88d280b8f545f"
+            "url": "https://dl.pstmn.io/download/version/12.41.0/windows64#/dl.7z",
+            "hash": "sha1:76a42034ba544948b4ebb04c7724a84551e6941b"
         }
     },
     "pre_install": [
